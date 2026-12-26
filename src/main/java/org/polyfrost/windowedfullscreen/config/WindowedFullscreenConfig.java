@@ -12,8 +12,8 @@ public class WindowedFullscreenConfig extends Config {
     }
 
     @Switch(
-            title = "Windowed Fullscreen",
-            description = "Implement Windowed Fullscreen in Minecraft, allowing you to drag your mouse outside the window."
+            title = "windowedfullscreen.config.windowed-fullscreen",
+            description = "windowedfullscreen.config.windowed-fullscreen.description"
     )
     public boolean windowedFullscreen = false;
 }
